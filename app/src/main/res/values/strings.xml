@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Manajemen Kontrakan</string>
+    <string name="add_tenant">Tambah Penyewa</string>
+    <string name="tenant_name">Nama Penyewa</string>
+    <string name="tenant_origin">Asal Penyewa</string>
+    <string name="rented_place_name">Nama Tempat yang Disewa</string>
+    <string name="rent_price">Harga Sewa Perbulan</string>
+    <string name="start_date">Tanggal Mulai Sewa</string>
+    <string name="end_date">Tanggal Selesai Sewa</string>
+    <string name="is_paid_full">Sudah Lunas</string>
+    <string name="ktp_photo">Foto KTP</string>
+    <string name="receipt_photo">Foto Kwitansi</string>
+    <string name="save_data">Simpan Data</string>
+    <string name="rent_expiry_warning">Sewa Hampir Habis</string>
+    <string name="rent_expiry_message">Sewa %1$s akan habis dalam %2$d hari lagi!</string>
+    <string name="days_remaining">Habis dalam %d hari</string>
+    <string name="rent_expired">Sewa Habis</string>
+    <string name="paid">Lunas</string>
+    <string name="not_paid">Belum Lunas</string>
+    <string name="remaining_balance">Sisa Pembayaran: %s</string>
+    <string name="total_rent_label">(Total Sewa: %s)</string>
+    <string name="remaining_dialog">Sisa: %s</string>
+</resources>
